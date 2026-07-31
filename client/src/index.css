@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Signature element: ledger-line rows, like a typed invoice line item
+   ("Description ......... $Amount") using a dotted leader. */
+.ledger-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.ledger-line .leader {
+  flex: 1;
+  border-bottom: 1px dotted #b9b2a3;
+  height: 0;
+  transform: translateY(-4px);
+}
+
+/* Signature element: a rotated ink-stamp badge for invoice/task status */
+.stamp {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  padding: 0.15rem 0.55rem;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  transform: rotate(-3deg);
+  text-transform: uppercase;
+}
+
+.tabular {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
